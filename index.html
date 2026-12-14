@@ -2,41 +2,43 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171016"><title>A gift for you</title>
+<meta name="theme-color" content="#09090b"><title>A gift for you — 911</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="grain"></div>
-<main>
-<section class="flower-screen" id="flowerScreen">
-  <div class="topline"><span>JUST FOR YOU</span><span>A SMALL SURPRISE · 01</span></div>
-  <div class="flower-photo"></div>
-  <div class="flower-shade"></div>
-  <div class="flower-content">
-    <span class="kicker">A LITTLE SOMETHING, WITH LOVE</span>
-    <h1>A bouquet<br><i>for you.</i></h1>
-    <p>Because some moments deserve<br>something beautiful.</p>
-    <button class="gift-button" id="openGift"><span>OPEN YOUR GIFT</span><b>↗</b></button>
-  </div>
-  <div class="bottom-note"><span>AN ONLINE GIFT</span><span>MADE TO MAKE YOU SMILE</span></div>
-  <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div><div class="petal p4"></div>
+<div class="film-grain"></div>
+<section class="intro" id="intro">
+ <div class="intro-image"></div><div class="intro-overlay"></div>
+ <div class="nav"><span>FOR SOMEONE SPECIAL</span><span>ONE-OF-ONE GIFT <b>✳</b></span></div>
+ <div class="intro-copy">
+  <div class="overline"><span></span> A LITTLE SURPRISE</div>
+  <h1>First, a little<br><em>beauty.</em></h1>
+  <p>A bouquet to make the moment softer.<br>And something unexpected after.</p>
+  <button id="openGift"><span>UNWRAP YOUR GIFT</span><b>↗</b></button>
+ </div>
+ <div class="intro-bottom"><span>FLOWERS, JUST BECAUSE.</span><span>SCROLL LESS. FEEL MORE.</span></div>
+ <div class="floating-petal petal-a"></div><div class="floating-petal petal-b"></div><div class="floating-petal petal-c"></div>
 </section>
 
-<section class="car-screen" id="carScreen" aria-hidden="true">
-  <div class="car-backdrop"></div>
-  <div class="car-vignette"></div>
-  <header class="car-header"><span class="logo">911 <i>／</i> GT3 RS</span><span class="arrival"><i></i> A DREAM, DELIVERED</span></header>
-  <div class="car-caption">
-    <span class="kicker">THE SECOND PART OF YOUR GIFT</span>
-    <h2>Some gifts<br>make your <i>heart race.</i></h2>
-    <p>Porsche 911 GT3 RS</p>
-  </div>
-  <div class="car-image-wrap"><img src="porsche-911.webp" alt="Silver Porsche 911 GT3 RS with red wheels"></div>
-  <div class="car-footer"><span>PORSCHE 911 GT3 RS</span><span>AN ONLINE GIFT / WITH A LITTLE HORSEPOWER</span></div>
-  <button class="replay" id="replay">↻ &nbsp; EXPERIENCE AGAIN</button>
+<section class="reveal" id="reveal" aria-hidden="true">
+ <div class="transition-flash" id="flash"></div>
+ <div class="car-bg"></div><div class="car-shade"></div>
+ <div class="topbar"><span class="wordmark">PORSCHE <i>／</i> 911</span><span class="status"><i></i> A DREAM, DELIVERED</span></div>
+ <div class="giant-number" aria-hidden="true">911</div>
+ <div class="copy-block">
+  <div class="overline"><span></span> THE UNEXPECTED PART</div>
+  <h2>For the love<br>of <em>the drive.</em></h2>
+  <div class="model">911 GT3 RS <span>—</span> PURE EMOTION</div>
+ </div>
+ <div class="car-visual" id="carVisual">
+  <div class="light-sweep"></div>
+  <img src="porsche-scene.jpg" alt="Silver Porsche 911 GT3 RS with red wheels and large rear wing">
+ </div>
+ <div class="spec-line"><span>01 / ICONIC SILHOUETTE</span><span>02 / TRACK-BRED SPIRIT</span><span>03 / YOUR DREAM CAR</span></div>
+ <div class="bottom-bar"><span>AN ONLINE GIFT / WITH A LITTLE HORSEPOWER</span><span>MADE TO MAKE YOU SMILE</span></div>
+ <button class="again" id="again">↻ &nbsp; PLAY THE REVEAL AGAIN</button>
 </section>
-</main>
 <script src="script.js"></script>
 </body></html>
