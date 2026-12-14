@@ -1,84 +1,105 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090b10">
-<title>A gift in motion — Porsche 911</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="grain"></div>
-<canvas id="particles"></canvas>
-
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One beautiful surprise — 911</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="noise"></div><canvas id="petals"></canvas>
 <section class="intro" id="intro">
-  <div class="intro-top"><span>JUST FOR YOU</span><span class="tiny-mark">✳</span><span>01 / 02</span></div>
-  <div class="garden-glow"></div>
-  <div class="garden">
-    <div class="stem s1"></div><div class="stem s2"></div><div class="stem s3"></div><div class="stem s4"></div>
-    <div class="flower f1"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
-    <div class="flower f2"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
-    <div class="flower f3"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
-    <div class="flower f4"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
-    <div class="leaf l1"></div><div class="leaf l2"></div><div class="leaf l3"></div><div class="leaf l4"></div>
-    <div class="dust d1"></div><div class="dust d2"></div><div class="dust d3"></div>
-  </div>
-  <div class="intro-copy">
-    <p class="eyebrow">A SMALL SURPRISE, WITH A BIG FEELING</p>
-    <h1>A little something<br><em>beautiful.</em></h1>
-    <p class="sub">Some gifts are meant to bloom.<br>Some are meant to make your heart race.</p>
-    <button id="openGift" class="open-btn"><span>Open your gift</span><b>↗</b></button>
-  </div>
-  <div class="intro-bottom"><span>MADE WITH A LITTLE MAGIC</span><span>SCROLL LESS. FEEL MORE.</span></div>
+ <div class="topline"><span>AN UNEXPECTED GIFT</span><span>✳</span><span>01 — 02</span></div>
+ <div class="flower-scene">
+  <div class="halo"></div><div class="flower f-a"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="flower f-b"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="flower f-c"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="flower f-d"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+  <div class="stem st-a"></div><div class="stem st-b"></div><div class="stem st-c"></div><div class="stem st-d"></div>
+  <div class="leaf lf-a"></div><div class="leaf lf-b"></div><div class="leaf lf-c"></div><div class="leaf lf-d"></div>
+  <div class="spark sp-a"></div><div class="spark sp-b"></div><div class="spark sp-c"></div>
+ </div>
+ <div class="intro-copy"><p class="kicker">FOR THE MOMENTS THAT MATTER</p><h1>A little gift<br><em>just for you.</em></h1>
+ <p class="intro-note">First, something beautiful.<br>Then, something unforgettable.</p>
+ <button id="open"><span>OPEN YOUR GIFT</span><b>↗</b></button></div>
+ <div class="bottomline"><span>MADE TO MAKE YOU SMILE</span><span>WITH LOVE · 2026</span></div>
 </section>
 
-<section class="drive" id="drive" aria-hidden="true">
-  <div class="sky"></div><div class="sun"></div>
-  <div class="mountain m-back"></div><div class="mountain m-front"></div>
-  <div class="haze"></div>
-  <div class="road"><div class="road-line"></div><div class="road-line line2"></div></div>
-  <div class="drive-top"><span>THE ART OF THE DRIVE</span><span>02 / 02</span></div>
-  <div class="ghost-number">911</div>
-  <div class="car-wrap" id="carWrap">
-    <div class="light-beam left"></div><div class="light-beam right"></div>
-    <svg class="car" viewBox="0 0 1000 420" role="img" aria-label="Original illustrated Porsche 911-inspired sports car">
-      <defs>
-        <linearGradient id="body" x1="0" y1="0" x2="0.2" y2="1"><stop stop-color="#fff" offset="0"/><stop stop-color="#bfc6ce" offset=".22"/><stop stop-color="#65717d" offset=".55"/><stop stop-color="#e7edf1" offset=".73"/><stop stop-color="#59616b" offset="1"/></linearGradient>
-        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15232f"/><stop offset=".45" stop-color="#536a78"/><stop offset="1" stop-color="#0a111a"/></linearGradient>
-        <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f5f5"/><stop offset=".4" stop-color="#59616a"/><stop offset="1" stop-color="#171b20"/></linearGradient>
-        <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
-      </defs>
-      <ellipse cx="510" cy="355" rx="390" ry="34" fill="#000" opacity=".5"/>
-      <path d="M125 286 Q145 245 214 222 L310 197 Q365 112 475 99 Q589 85 674 157 L762 191 Q842 202 883 252 L905 292 Q905 321 864 328 L140 328 Q105 320 125 286Z" fill="url(#body)" stroke="#f4f5f6" stroke-width="3"/>
-      <path d="M320 195 Q376 117 478 113 Q580 105 650 169 L690 198 L296 207Z" fill="url(#glass)" stroke="#dce2e7" stroke-width="5"/>
-      <path d="M492 116 L501 197" stroke="#aeb8c1" stroke-width="4" opacity=".7"/>
-      <path d="M220 228 Q410 208 697 218 Q790 222 850 264" fill="none" stroke="#fff" stroke-width="5" opacity=".65"/>
-      <path d="M145 277 Q180 249 240 251 L270 275 Q220 288 145 287Z" fill="#f7f2df"/>
-      <path d="M145 277 Q180 249 240 251 L270 275" fill="none" stroke="#fff" stroke-width="7" filter="url(#glow)" opacity=".7"/>
-      <path d="M785 238 Q840 244 875 278 L858 290 L790 274Z" fill="#c31f2b"/>
-      <path d="M260 300 Q510 315 870 297" fill="none" stroke="#262d34" stroke-width="9"/>
-      <path d="M355 212 L355 294 M693 210 L711 293" stroke="#65717d" stroke-width="3" opacity=".8"/>
-      <path d="M340 224 Q510 232 700 222" fill="none" stroke="#fff" stroke-width="2" opacity=".45"/>
-      <path d="M420 201 Q500 194 600 200" fill="none" stroke="#1b232c" stroke-width="5" opacity=".8"/>
-      <path d="M450 205 L450 211 M465 204 L465 210 M480 204 L480 210 M495 204 L495 210 M510 204 L510 210 M525 204 L525 210 M540 204 L540 210" stroke="#d8dce0" stroke-width="3"/>
-      <g><circle cx="286" cy="317" r="70" fill="#090c11"/><circle cx="286" cy="317" r="48" fill="url(#rim)" stroke="#aeb5bc" stroke-width="4"/><circle cx="286" cy="317" r="13" fill="#111820"/>
-      <g stroke="#171d25" stroke-width="8"><path d="M286 272V362 M241 317H331 M254 285L318 349 M318 285L254 349"/></g><circle cx="286" cy="317" r="8" fill="#d8dce0"/></g>
-      <g><circle cx="754" cy="317" r="70" fill="#090c11"/><circle cx="754" cy="317" r="48" fill="url(#rim)" stroke="#aeb5bc" stroke-width="4"/><circle cx="754" cy="317" r="13" fill="#111820"/>
-      <g stroke="#171d25" stroke-width="8"><path d="M754 272V362 M709 317H799 M722 285L786 349 M786 285L722 349"/></g><circle cx="754" cy="317" r="8" fill="#d8dce0"/></g>
-      <path d="M174 300 Q160 309 150 299 M860 302 L890 297" fill="none" stroke="#e9edf0" stroke-width="5"/>
-      <path d="M320 195 Q500 182 685 198" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>
-      <path d="M390 130 Q470 91 570 119" fill="none" stroke="#fff" stroke-width="3" opacity=".25"/>
-    </svg>
-  </div>
-  <div class="drive-copy">
-    <p class="eyebrow">NOT JUST A CAR. A FEELING.</p>
-    <h2>PORSCHE<br><em>911.</em></h2>
-    <p class="drive-desc">A little elegance.<br>A little adrenaline.<br>And a whole lot of wonder.</p>
-    <div class="specs"><span><b>911</b><small>ICONIC FORM</small></span><span><b>GT</b><small>PURE ATTITUDE</small></span><span><b>∞</b><small>THE FEELING</small></span></div>
-  </div>
-  <div class="drive-footer"><span>AN UNEXPECTED GIFT</span><button id="replay">↺ &nbsp; REPLAY THE MOMENT</button><span>STUTTGART / DREAMS</span></div>
-  <div class="flare"></div>
+<section class="reveal" id="reveal" aria-hidden="true">
+ <div class="scene-bg"><div class="sunset"></div><div class="sun"></div><div class="ridge ridge-one"></div><div class="ridge ridge-two"></div><div class="cityline"></div>
+ <div class="road"><div class="road-center"></div><div class="road-edge edge-left"></div><div class="road-edge edge-right"></div></div>
+ <div class="speed-lines"></div><div class="light-sweep"></div></div>
+ <div class="reveal-head"><span>THE ART OF THE DRIVE</span><span>02 — 02</span></div>
+ <div class="giant">911</div>
+ <div class="copy"><p class="kicker">A DREAM IN MOTION</p><h2>PORSCHE<br><em>911 GT3 RS</em></h2><p class="car-caption">Not just a machine.<br>A feeling you never forget.</p><div class="mini-spec"><span><b>911</b><small>ICONIC</small></span><span><b>GT3 RS</b><small>UNTAMED</small></span><span><b>∞</b><small>FEEL THE DRIVE</small></span></div></div>
+ <div class="car-stage" id="carStage">
+  <div class="headlight-beam beam-a"></div><div class="headlight-beam beam-b"></div>
+  <svg class="car" viewBox="0 0 1100 650" aria-label="Стилизованный Porsche 911 GT3 RS спереди в три четверти">
+   <defs>
+    <linearGradient id="paint" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#fff" /><stop offset=".17" stop-color="#cbd2d8"/><stop offset=".42" stop-color="#697783"/><stop offset=".65" stop-color="#dfe4e7"/><stop offset="1" stop-color="#3c4854"/></linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9fbfc"/><stop offset=".38" stop-color="#9daab4"/><stop offset=".7" stop-color="#e3e7e9"/><stop offset="1" stop-color="#65727c"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263b4b"/><stop offset=".45" stop-color="#0c1722"/><stop offset="1" stop-color="#516575"/></linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#29333c"/><stop offset="1" stop-color="#070b10"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5c58"/><stop offset="1" stop-color="#7c101b"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#fff"/><stop offset=".35" stop-color="#fff8d5"/><stop offset="1" stop-color="#fff8d500"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="shadow"><feGaussianBlur stdDeviation="20"/></filter>
+   </defs>
+   <!-- shadow -->
+   <ellipse cx="550" cy="558" rx="405" ry="48" fill="#000" opacity=".65" filter="url(#shadow)"/>
+   <!-- rear wing and supports -->
+   <path d="M220 204 L880 160 L925 185 L285 247Z" fill="#171e26" stroke="#64717b" stroke-width="5"/>
+   <path d="M300 222 L315 294 M810 190 L795 274" stroke="#1a222a" stroke-width="19"/>
+   <path d="M208 200 L875 157 L910 173 L255 226Z" fill="#343e48" stroke="#b9c2c9" stroke-width="3"/>
+   <!-- back wheel silhouette -->
+   <path d="M145 422 Q152 300 264 285 L350 315 L375 498 L140 512Z" fill="#090d12"/>
+   <!-- main body side -->
+   <path d="M170 442 Q184 337 300 286 L420 230 Q550 176 702 212 L837 282 Q941 323 974 421 L958 503 Q870 547 730 548 L255 550 Q159 525 170 442Z" fill="url(#paint)" stroke="#e7edf0" stroke-width="5"/>
+   <!-- roof / windscreen -->
+   <path d="M357 282 Q460 179 641 202 Q742 216 824 292 L780 341 L314 359Z" fill="url(#glass)" stroke="#c8d0d6" stroke-width="7"/>
+   <path d="M587 207 L570 345" stroke="#8796a1" stroke-width="5"/>
+   <path d="M368 281 Q480 202 580 207" fill="none" stroke="#fff" stroke-width="4" opacity=".5"/>
+   <!-- hood front perspective -->
+   <path d="M310 357 Q485 311 785 338 Q891 358 962 425 L926 481 Q760 507 547 496 L220 480 Q238 408 310 357Z" fill="url(#hood)" stroke="#f8fafb" stroke-width="4"/>
+   <path d="M344 367 Q557 323 775 352" fill="none" stroke="#fff" stroke-width="7" opacity=".72"/>
+   <path d="M390 380 Q420 429 437 490 M754 360 Q727 421 709 496" fill="none" stroke="#697985" stroke-width="4" opacity=".55"/>
+   <!-- front fascia -->
+   <path d="M213 455 Q545 493 929 460 L949 507 Q865 558 572 565 Q295 565 179 516Z" fill="url(#dark)" stroke="#c6cdd2" stroke-width="4"/>
+   <path d="M292 489 Q535 521 866 491 L843 535 Q550 557 308 530Z" fill="#05090d" stroke="#65717b" stroke-width="3"/>
+   <!-- intakes -->
+   <path d="M232 469 L348 481 L331 528 L211 510Z" fill="#090d12" stroke="#7b8993" stroke-width="3"/>
+   <path d="M858 480 L929 468 L941 506 L864 527Z" fill="#090d12" stroke="#7b8993" stroke-width="3"/>
+   <path d="M384 494 L460 502 L451 542 L370 535Z M693 502 L770 496 L786 535 L702 542Z" fill="#111a22" stroke="#52616c" stroke-width="3"/>
+   <!-- headlamps -->
+   <path d="M265 410 Q305 382 369 395 L354 439 Q296 443 247 430Z" fill="#dfe8eb" stroke="#fff" stroke-width="5"/>
+   <ellipse cx="309" cy="416" rx="42" ry="22" fill="url(#lamp)" opacity=".95"/>
+   <path d="M819 397 Q874 395 915 431 L893 451 Q841 444 802 427Z" fill="#e5ecee" stroke="#fff" stroke-width="5"/>
+   <ellipse cx="861" cy="425" rx="42" ry="20" fill="url(#lamp)" opacity=".95"/>
+   <!-- red accents -->
+   <path d="M193 493 L249 501 L237 518 L186 510Z M900 493 L938 486 L945 503 L909 516Z" fill="url(#red)"/>
+   <path d="M290 545 Q550 579 857 544" fill="none" stroke="#d5dce0" stroke-width="4" opacity=".7"/>
+   <!-- front wheel visible -->
+   <g transform="translate(820 490) rotate(-13)">
+    <ellipse rx="91" ry="112" fill="#080c11" stroke="#404a53" stroke-width="7"/>
+    <ellipse rx="62" ry="81" fill="#aab2b8" stroke="#e4e8eb" stroke-width="5"/>
+    <ellipse rx="48" ry="65" fill="#161e26"/>
+    <g stroke="#c6cdd2" stroke-width="9"><path d="M0 -58V58 M-44 -40L44 40 M-44 40L44 -40 M-52 0H52"/></g>
+    <circle r="14" fill="#d9e0e4"/><circle r="6" fill="#2a333b"/>
+   </g>
+   <!-- left wheel partly visible -->
+   <g transform="translate(260 495) rotate(-10)">
+    <ellipse rx="72" ry="92" fill="#080c11" stroke="#424c54" stroke-width="6"/>
+    <ellipse rx="47" ry="63" fill="#9da8b0" stroke="#e2e7ea" stroke-width="4"/>
+    <ellipse rx="34" ry="48" fill="#161e26"/>
+    <g stroke="#c6cdd2" stroke-width="7"><path d="M0 -45V45 M-34 -30L34 30 M-34 30L34 -30 M-39 0H39"/></g><circle r="10" fill="#d9e0e4"/>
+   </g>
+   <!-- mirrors, aero details -->
+   <path d="M332 331 Q291 310 264 332 L279 359 L347 354Z" fill="url(#paint)" stroke="#e7edf0" stroke-width="4"/>
+   <path d="M780 323 Q824 301 854 331 L842 355 L785 352Z" fill="url(#paint)" stroke="#e7edf0" stroke-width="4"/>
+   <path d="M505 371 Q550 360 594 371" fill="none" stroke="#52616c" stroke-width="3" opacity=".7"/>
+   <path d="M507 377 L593 377" stroke="#d8e0e4" stroke-width="3"/>
+   <path d="M515 393 L585 393" stroke="#d8e0e4" stroke-width="2" opacity=".6"/>
+   <path d="M448 448 Q550 462 668 447" fill="none" stroke="#fff" stroke-width="3" opacity=".35"/>
+   <path d="M183 450 Q165 462 169 489" fill="none" stroke="#fff" stroke-width="5" opacity=".5"/>
+  </svg>
+ </div>
+ <div class="lower"><span>ONE MOMENT. A THOUSAND EMOTIONS.</span><button id="again">↺ &nbsp; EXPERIENCE AGAIN</button><span>STUTTGART · 911</span></div>
+ <div class="flash"></div>
 </section>
-<script src="script.js"></script>
-</body></html>
+<script src="script.js"></script></body></html>
